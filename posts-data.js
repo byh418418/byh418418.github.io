@@ -1,5 +1,53 @@
 window.FOTOPOP_POSTS = [
  {
+  "title": "¡Fotopop ya está abierto en Parque Las Américas!",
+  "caption": "¡Fotopop ya está abierto en Parque Las Américas!\nPasá con tus amigos o tu date a estrenar nuestro nuevo spot.\n\n📍 Parque Las Américas (Nivel 2 · frente a Saúl)",
+  "images": [
+   "18000118359028935.jpg",
+   "18043214429649201.jpg",
+   "18168098263433531.jpg",
+   "18096167366698148.jpg",
+   "17867791698696806.jpg",
+   "18660937015030559.jpg",
+   "17920939362264909.jpg"
+  ],
+  "cover": "18000118359028935.jpg",
+  "location": "Parque Las Américas",
+  "tags": [],
+  "type": "post",
+  "videos": {
+   "18043214429649201.jpg": "18043214429649201.mp4"
+  },
+  "date": "2026-12-02"
+ },
+ {
+  "title": "¡FOTOPOP llega a Parque Las Américas!",
+  "caption": "¡FOTOPOP llega a Parque Las Américas!\n\nUna nueva forma de crear recuerdos en Parque Las Américas… y empieza mañana, martes 1 de diciembre.\n\nYa estamos dejando todo listo para que vengás con tus amigos a estrenar nuestra nueva cabina y llevarte tus fotos favoritas🩷\n\n¿Con quién vas a venir primero? Etiquetalo abajo👇",
+  "images": [
+   "18122903092961444.jpg"
+  ],
+  "cover": "18122903092961444.jpg",
+  "location": "Parque Las Américas",
+  "tags": [],
+  "type": "post",
+  "videos": {},
+  "date": "2026-11-30"
+ },
+ {
+  "title": "Últimos días en Avia",
+  "caption": "Últimos días en Avia 📍🩷\n\nQueremos contarles que nuestra cabina en Avia estará operando hasta este lunes 30 de noviembre. \n¡Todavía tenés chance de pasar por tus últimas fotos ahí este finde! 📸✨\n\nLo mejor: esta cabina se muda muy pronto a nuestro nuevo spot en Parque Las Américas 👀🎉 \nSeguimos abiertos en nuestras demás ubicaciones y listos para verlos allá.",
+  "images": [
+   "18094341248236918.jpg",
+   "18184238185431922.jpg"
+  ],
+  "cover": "18094341248236918.jpg",
+  "location": "Parque Las Américas · AVIA",
+  "tags": [],
+  "type": "post",
+  "videos": {},
+  "date": "2026-11-27"
+ },
+ {
   "title": "Sí, abrimos nuevo spot",
   "caption": "Sí, abrimos nuevo spot 👀📍\n¿Ya sabés dónde es? \nLos primeros 3 en adivinar se llevan una sesión gratis. 😉📸\nTirá tu respuesta abajo👇",
   "images": [
@@ -402,7 +450,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-09-30"
  },
  {
   "title": "SPOOKY SZN IS COMING.",
@@ -417,7 +465,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "17948614194305630.jpg": "17948614194305630.mp4"
   },
-  "date": null
+  "date": "2026-09-27"
  },
  {
   "title": "¿Cuántas de estas hacés vos?",
@@ -434,7 +482,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-09-25"
  },
  {
   "title": "Bag essentials. Los básicos de siempre.",
@@ -447,7 +495,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-09-22"
  },
  {
   "title": "The Fotopop Archive.",
@@ -466,7 +514,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-09-19"
  },
  {
   "title": "pov : finding Fotopop cayalá.",
@@ -481,7 +529,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18197424379386189.jpg": "18197424379386189.mp4"
   },
-  "date": null
+  "date": "2026-09-16"
  },
  {
   "title": "Llegamos a Cayalá!!!",
@@ -499,7 +547,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-09-12"
  },
  {
   "title": "Cayalá. Mañana.",
@@ -514,7 +562,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-09-11"
  },
  {
   "title": "12 de septiembre. Opening de Cayalá Spot.",
@@ -530,7 +578,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-09-09"
  },
  {
   "title": "Cayalá, next week...!",
@@ -547,7 +595,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-09-06"
  },
  {
   "title": "Cerrando una era en Tikal Futura.",
@@ -560,7 +608,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-09-05"
  },
  {
   "title": "Coming soon...!",
@@ -575,7 +623,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18431618890179150.jpg": "18431618890179150.mp4"
   },
-  "date": null
+  "date": "2026-09-03"
  },
  {
   "title": "El Camera Frame que necesitabas.",
@@ -590,7 +638,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "17965228929158376.jpg": "17965228929158376.mp4"
   },
-  "date": null
+  "date": "2026-09-01"
  },
  {
   "title": "Tu nueva obsesión en Pradera Concepción",
@@ -603,7 +651,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-08-29"
  },
  {
   "title": "el upgrade que tu camera roll necesitaba.",
@@ -617,7 +665,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-08-26"
  },
  {
   "title": "New folder created: My Album Frame.",
@@ -632,7 +680,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18375245335231411.jpg": "18375245335231411.mp4"
   },
-  "date": null
+  "date": "2026-08-23"
  },
  {
   "title": "YESSSS!",
@@ -647,7 +695,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18467614657113430.jpg": "18467614657113430.mp4"
   },
-  "date": null
+  "date": "2026-08-20"
  },
  {
   "title": "Wait, ¿un frame con iPhone aesthetic en Fotopop?",
@@ -664,7 +712,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-08-15"
  },
  {
   "title": "New album created.",
@@ -681,7 +729,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-08-15"
  },
  {
   "title": "New album created.",
@@ -699,7 +747,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-08-15"
  },
  {
   "title": "Recién impresos, tus retratos con ese look.",
@@ -715,7 +763,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-08-12"
  },
  {
   "title": "Bring your people. Timestamp it.",
@@ -730,7 +778,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-08-09"
  },
  {
   "title": "fotopop_therapy.mp4",
@@ -745,7 +793,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18120714835852196.jpg": "18120714835852196.mp4"
   },
-  "date": null
+  "date": "2026-08-06"
  },
  {
   "title": "¿Ya sabes cómo llegar a FotoPop-up en Pradera Con…",
@@ -760,7 +808,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18124842472745087.jpg": "18124842472745087.mp4"
   },
-  "date": null
+  "date": "2026-08-03"
  },
  {
   "title": "Fotopop-up #1",
@@ -776,7 +824,7 @@ window.FOTOPOP_POSTS = [
   ],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-08-01"
  },
  {
   "title": "Your camera roll is about to get a lot pinker.",
@@ -791,7 +839,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "17960181240167726.jpg": "17960181240167726.mp4"
   },
-  "date": null
+  "date": "2026-07-30"
  },
  {
   "title": "get ready, new drop loading…",
@@ -805,7 +853,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-07-27"
  },
  {
   "title": "New look. White letters.",
@@ -825,7 +873,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-07-26"
  },
  {
   "title": "date idea: fotopop",
@@ -842,7 +890,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18116700082922390.jpg": "18116700082922390.mp4"
   },
-  "date": null
+  "date": "2026-07-24"
  },
  {
   "title": "Así es como encuentras tu alter ego en Fotopop.",
@@ -857,7 +905,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18135676516578469.jpg": "18135676516578469.mp4"
   },
-  "date": null
+  "date": "2026-07-22"
  },
  {
   "title": "Our color collection",
@@ -874,7 +922,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-07-19"
  },
  {
   "title": "Cómo llegar a Fotopop Majadas Once",
@@ -889,7 +937,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18122670892748532.jpg": "18122670892748532.mp4"
   },
-  "date": null
+  "date": "2026-07-16"
  },
  {
   "title": "Fotopop Majadas Once. Ya abierto.",
@@ -902,7 +950,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-07-14"
  },
  {
   "title": "pov: eligiendo tu fotita favorita con nuestro Soc…",
@@ -935,7 +983,7 @@ window.FOTOPOP_POSTS = [
    "18154004674433792.jpg": "18154004674433792.mp4",
    "18094478558058617.jpg": "18094478558058617.mp4"
   },
-  "date": null
+  "date": "2026-07-13"
  },
  {
   "title": "Oops, chat leaked.",
@@ -950,7 +998,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18012617792724108.jpg": "18012617792724108.mp4"
   },
-  "date": null
+  "date": "2026-07-09"
  },
  {
   "title": "how to fotopop: tutorial completo",
@@ -965,7 +1013,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18107803432971828.jpg": "18107803432971828.mp4"
   },
-  "date": null
+  "date": "2026-07-06"
  },
  {
   "title": "¡Nos mudamos!",
@@ -982,7 +1030,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18123209320683940.jpg": "18123209320683940.mp4"
   },
-  "date": null
+  "date": "2026-07-03"
  },
  {
   "title": "pov : vas al nuevo high angle rosa de Fotopop",
@@ -1004,7 +1052,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-07-02"
  },
  {
   "title": "Location 04 loading... ⏳",
@@ -1020,7 +1068,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "17910354870424946.jpg": "17910354870424946.mp4"
   },
-  "date": null
+  "date": "2026-06-29"
  },
  {
   "title": "Barbiecore lookbook: Hyper Pink edition.",
@@ -1037,7 +1085,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-06-24"
  },
  {
   "title": "Barbiecore, but make it hyper chic.",
@@ -1056,7 +1104,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18212307835337763.jpg": "18212307835337763.mp4"
   },
-  "date": null
+  "date": "2026-06-22"
  },
  {
   "title": "Blokecore: Un fashion aesthetic que transforma la…",
@@ -1071,7 +1119,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-06-18"
  },
  {
   "title": "HYPER PINK",
@@ -1088,7 +1136,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-06-16"
  },
  {
   "title": "Oficialmente empezó la soccer season.",
@@ -1103,7 +1151,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18104602795805153.jpg": "18104602795805153.mp4"
   },
-  "date": null
+  "date": "2026-06-11"
  },
  {
   "title": "¡Los ganadores del [Ágape MM X Fotopop] BE THE NEX…",
@@ -1120,7 +1168,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-06-08"
  },
  {
   "title": "Destination: Hyper Pink.",
@@ -1135,7 +1183,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18102755879078891.jpg": "18102755879078891.mp4"
   },
-  "date": null
+  "date": "2026-06-06"
  },
  {
   "title": "HYPER PINK BOOTH OPEN",
@@ -1150,7 +1198,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-06-05"
  },
  {
   "title": "NEW DROP : HYPER PINK",
@@ -1163,7 +1211,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-06-04"
  },
  {
   "title": "Bring your BLOKECORE. Fotopop.",
@@ -1178,7 +1226,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "17929414797101745.jpg": "17929414797101745.mp4"
   },
-  "date": null
+  "date": "2026-05-30"
  },
  {
   "title": "AVIA. PINK BOOTH. NEXT WEEK.",
@@ -1193,7 +1241,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18469348768103503.jpg": "18469348768103503.mp4"
   },
-  "date": null
+  "date": "2026-05-26"
  },
  {
   "title": "Fotopop Soccer Season: OPEN",
@@ -1226,7 +1274,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-05-22"
  },
  {
   "title": "This or That : Fotopop Edition",
@@ -1241,7 +1289,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18092584586584713.jpg": "18092584586584713.mp4"
   },
-  "date": null
+  "date": "2026-05-18"
  },
  {
   "title": "Nuestras official models del Fotopop x Ágape Chal…",
@@ -1258,7 +1306,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18044500439785708.jpg": "18044500439785708.mp4"
   },
-  "date": null
+  "date": "2026-05-16"
  },
  {
   "title": "Find Your Alter Ego at Fotopop.",
@@ -1273,7 +1321,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18099700985105675.jpg": "18099700985105675.mp4"
   },
-  "date": null
+  "date": "2026-05-14"
  },
  {
   "title": "Don't be ridiculous. Everybody wants this",
@@ -1289,7 +1337,7 @@ window.FOTOPOP_POSTS = [
   ],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-05-07"
  },
  {
   "title": "Lo que las mamás de verdad quieren este Día de la …",
@@ -1311,7 +1359,7 @@ window.FOTOPOP_POSTS = [
   ],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-05-06"
  },
  {
   "title": "\"Got it from my mom.\"",
@@ -1333,7 +1381,7 @@ window.FOTOPOP_POSTS = [
   ],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-05-05"
  },
  {
   "title": "La guía de poses que necesitabas para ganar el #B…",
@@ -1350,7 +1398,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18003905663865234.jpg": "18003905663865234.mp4"
   },
-  "date": null
+  "date": "2026-05-02"
  },
  {
   "title": "¿Lista para ser la próxima New Face?",
@@ -1370,7 +1418,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18146346427491751.jpg": "18146346427491751.mp4"
   },
-  "date": null
+  "date": "2026-04-27"
  },
  {
   "title": "Featured on Revista Femenina",
@@ -1387,7 +1435,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-04-24"
  },
  {
   "title": "Ágape MM X Fotopop",
@@ -1410,7 +1458,7 @@ window.FOTOPOP_POSTS = [
   ],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-04-21"
  },
  {
   "title": "Fotopop X Ágape MM",
@@ -1435,7 +1483,7 @@ window.FOTOPOP_POSTS = [
   ],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-04-21"
  },
  {
   "title": "Find Your Alter Ego,",
@@ -1450,7 +1498,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18119410762725218.jpg": "18119410762725218.mp4"
   },
-  "date": null
+  "date": "2026-04-21"
  },
  {
   "title": "Fotopop x Ágape MM",
@@ -1465,7 +1513,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18198534382348557.jpg": "18198534382348557.mp4"
   },
-  "date": null
+  "date": "2026-04-07"
  },
  {
   "title": "Fotopop x Ágape MM",
@@ -1478,7 +1526,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-04-05"
  },
  {
   "title": "Mis essentials para hoy",
@@ -1497,7 +1545,7 @@ window.FOTOPOP_POSTS = [
   ],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-04-01"
  },
  {
   "title": "We keep it clean.",
@@ -1512,7 +1560,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18040947209772166.jpg": "18040947209772166.mp4"
   },
-  "date": null
+  "date": "2026-03-29"
  },
  {
   "title": "Pure reflection",
@@ -1532,7 +1580,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-03-25"
  },
  {
   "title": "Not just a booth. It‘s a studio.",
@@ -1547,7 +1595,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18105714082867082.jpg": "18105714082867082.mp4"
   },
-  "date": null
+  "date": "2026-03-22"
  },
  {
   "title": "NEW DROP : B&W SIGNATURE",
@@ -1562,7 +1610,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "17853679014633368.jpg": "17853679014633368.mp4"
   },
-  "date": null
+  "date": "2026-03-18"
  },
  {
   "title": "NOW OPEN : INFINITE BLUE",
@@ -1577,7 +1625,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-03-13"
  },
  {
   "title": "Cómo llegar al High Angle Photo Booth en Tikal Fu…",
@@ -1592,7 +1640,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "17954341044092062.jpg": "17954341044092062.mp4"
   },
-  "date": null
+  "date": "2026-03-12"
  },
  {
   "title": "LUCKY DRAW EVENT : 100% WIN RATE",
@@ -1610,7 +1658,7 @@ window.FOTOPOP_POSTS = [
   ],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-03-09"
  },
  {
   "title": "INFINITE BLUE : Inspired by Casa Azul",
@@ -1633,7 +1681,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-03-08"
  },
  {
   "title": "Photobooth High Angle : Infinite Blue",
@@ -1650,7 +1698,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-03-06"
  },
  {
   "title": "Expanding the archive.",
@@ -1665,7 +1713,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18058290680389947.jpg": "18058290680389947.mp4"
   },
-  "date": null
+  "date": "2026-03-01"
  },
  {
   "title": "ARCHIVED",
@@ -1678,7 +1726,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-02-26"
  },
  {
   "title": "The very first high angle photo booth in Guatemal…",
@@ -1693,7 +1741,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18095733070791448.jpg": "18095733070791448.mp4"
   },
-  "date": null
+  "date": "2026-02-24"
  },
  {
   "title": "The foundation",
@@ -1715,7 +1763,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-02-20"
  },
  {
   "title": "system: reflective chronos",
@@ -1735,7 +1783,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-02-19"
  },
  {
   "title": "FOTOPOP 2026 Signature Frame Collection",
@@ -1754,7 +1802,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-02-18"
  },
  {
   "title": "GRAND OPENING. WE ARE OPEN",
@@ -1769,7 +1817,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-02-14"
  },
  {
   "title": "¿Cómo llegar a Fotopop?",
@@ -1784,7 +1832,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18108103516672125.jpg": "18108103516672125.mp4"
   },
-  "date": null
+  "date": "2026-02-13"
  },
  {
   "title": "Guía rápida para tu primera vez en Fotopop.",
@@ -1799,7 +1847,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "17911340928301078.jpg": "17911340928301078.mp4"
   },
-  "date": null
+  "date": "2026-02-12"
  },
  {
   "title": "¿Por qué conformarte con un selfie?",
@@ -1814,7 +1862,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "18095159047978292.jpg": "18095159047978292.mp4"
   },
-  "date": null
+  "date": "2026-02-10"
  },
  {
   "title": "Fotopop] OPENING SOON!",
@@ -1829,7 +1877,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "17876963412482090.jpg": "17876963412482090.mp4"
   },
-  "date": null
+  "date": "2026-02-08"
  },
  {
   "title": "Meet Reflective Chronos, our signature booth",
@@ -1844,7 +1892,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-02-01"
  },
  {
   "title": "High angle. Higher vibe",
@@ -1857,7 +1905,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-02-01"
  },
  {
   "title": "Life is a collection of fleeting seconds, most of…",
@@ -1872,7 +1920,7 @@ window.FOTOPOP_POSTS = [
   "videos": {
    "17993740523871948.jpg": "17993740523871948.mp4"
   },
-  "date": null
+  "date": "2026-02-01"
  },
  {
   "title": "¡Hola Guatemala!",
@@ -1885,7 +1933,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-01-30"
  },
  {
   "title": "Pop your color, Pop your vibe",
@@ -1898,7 +1946,7 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-01-30"
  },
  {
   "title": "Algo nuevo viene a Guate",
@@ -1911,6 +1959,6 @@ window.FOTOPOP_POSTS = [
   "tags": [],
   "type": "post",
   "videos": {},
-  "date": null
+  "date": "2026-01-30"
  }
 ];

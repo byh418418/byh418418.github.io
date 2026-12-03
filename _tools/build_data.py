@@ -111,12 +111,21 @@ def ts_of(entry):
 
 def main():
     posts = json.load(open(os.path.join(MEDIA, 'posts_1.json'), encoding='utf-8'))
-    reels = json.load(open(os.path.join(MEDIA, 'reels.json'), encoding='utf-8'))['ig_reels_media']
 
-    # 9월 작업 직전 백업을 기준으로 병합 (재실행 가능하도록)
-    base = os.path.join(SITE, '.backup-20261126', 'posts-data.js')
+    # 기간을 짧게 받은 export에는 reels.json이 아예 없을 수 있음
+    reels_path = os.path.join(MEDIA, 'reels.json')
+    if os.path.exists(reels_path):
+        reels = json.load(open(reels_path, encoding='utf-8'))['ig_reels_media']
+    else:
+        reels = []
+        print('⚠ reels.json 없음 — 이 기간의 릴스는 반영되지 않습니다.')
+
+    # 병합 기준이 되는 posts-data.js (BASE 환경변수로 지정 가능)
+    # 기본값: 작업 직전 백업 → 재실행해도 같은 결과가 나오게
+    base = os.environ.get('BASE') or os.path.join(SITE, '.backup-20261202', 'posts-data.js')
     src = open(base if os.path.exists(base) else os.path.join(SITE, 'posts-data.js'),
                encoding='utf-8').read()
+    print('기준 파일:', os.path.basename(os.path.dirname(base)) + '/' + os.path.basename(base))
     old = json.loads(src[src.index('['):src.rindex(']') + 1])
     old_ids = {i.rsplit('.', 1)[0] for p in old for i in p['images']}
     old_ids |= {v.rsplit('.', 1)[0] for p in old for v in p.get('videos', {}).values()}
@@ -146,6 +155,9 @@ def main():
     merged = []
     for p in old:
         t = max((ts_by_id.get(i.rsplit('.', 1)[0], 0) for i in p['images']), default=0)
+        # 기간을 짧게 받은 export에는 과거 게시물이 없음 → 기존 date를 그대로 유지
+        if not t and p.get('date'):
+            t = int(datetime.datetime.strptime(p['date'], '%Y-%m-%d').timestamp())
         p.setdefault('type', 'post')
         p.setdefault('videos', {})
         merged.append((t, p))
